@@ -8,10 +8,8 @@
 
 <div align="center">
   <a href="https://github.com/DevanshiBachhote2007"><img src="https://img.shields.io/badge/GitHub-DevanshiBachhote2007-0E7490?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/DevanshiCodesAI"><img src="https://img.shields.io/badge/Second_account-DevanshiCodesAI-6366F1?style=flat-square&logo=github&logoColor=white" alt="Second GitHub account" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say_hello-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/your-handle"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://mailto:devanshibachhote@email.com"><img src="https://img.shields.io/badge/Email-Say_hello-0891B2?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/devanshi-bachhote"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=DevanshiBachhote2007&label=Profile%20views&color=0e7490&style=flat-square" alt="Profile views" />
 </div>
 
@@ -233,8 +231,8 @@ If you have a messy dataset and a decision to make — that's exactly my kind of
 
 <br/>
 
-<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/✉️_Email_me-0E7490?style=for-the-badge&logoColor=white" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/your-handle"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://mailto:devanshibachhote@email.com"><img src="https://img.shields.io/badge/✉️_Email_me-0E7490?style=for-the-badge&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/devanshi-bachhote"><img src="https://img.shields.io/badge/💼_LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/DevanshiBachhote2007?tab=repositories"><img src="https://img.shields.io/badge/📁_All_repositories-334155?style=for-the-badge&logoColor=white" alt="Repositories" /></a>
 
 <br/><br/>
