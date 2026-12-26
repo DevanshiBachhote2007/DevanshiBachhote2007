@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Devanshi Bachhote — Data Analytics, Machine Learning and Business Intelligence">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F6FBFC"/>
+      <stop offset="100%" stop-color="#EFF6FB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="55%" stop-color="#0891B2"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0E7490" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeMask" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="card"><rect x="0" y="0" width="1280" height="340" rx="26"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1280" height="340" fill="url(#bg)"/>
+    <rect width="1280" height="340" fill="none" stroke="#E2E8F0" stroke-width="2" rx="26"/>
+
+    <!-- soft colour blobs -->
+    <circle cx="1050" cy="40" r="170" fill="#22D3EE" opacity="0.14" filter="url(#soft)"/>
+    <circle cx="180" cy="320" r="150" fill="#6366F1" opacity="0.10" filter="url(#soft)"/>
+    <circle cx="640" cy="-40" r="130" fill="#0E7490" opacity="0.07" filter="url(#soft)"/>
+
+    <!-- dot grid -->
+    <g fill="#0E7490" opacity="0.13">
+      <g id="row">
+        <circle cx="60" cy="60" r="2.4"/><circle cx="86" cy="60" r="2.4"/><circle cx="112" cy="60" r="2.4"/>
+        <circle cx="138" cy="60" r="2.4"/><circle cx="164" cy="60" r="2.4"/><circle cx="190" cy="60" r="2.4"/>
+      </g>
+      <use href="#row" y="26"/><use href="#row" y="52"/><use href="#row" y="78"/>
+      <g>
+        <circle cx="1092" cy="248" r="2.4"/><circle cx="1118" cy="248" r="2.4"/><circle cx="1144" cy="248" r="2.4"/>
+        <circle cx="1170" cy="248" r="2.4"/><circle cx="1196" cy="248" r="2.4"/><circle cx="1222" cy="248" r="2.4"/>
+        <circle cx="1092" cy="274" r="2.4"/><circle cx="1118" cy="274" r="2.4"/><circle cx="1144" cy="274" r="2.4"/>
+        <circle cx="1170" cy="274" r="2.4"/><circle cx="1196" cy="274" r="2.4"/><circle cx="1222" cy="274" r="2.4"/>
+        <circle cx="1092" cy="300" r="2.4"/><circle cx="1118" cy="300" r="2.4"/><circle cx="1144" cy="300" r="2.4"/>
+        <circle cx="1170" cy="300" r="2.4"/><circle cx="1196" cy="300" r="2.4"/><circle cx="1222" cy="300" r="2.4"/>
+      </g>
+    </g>
+
+    <!-- mini bar chart, left -->
+    <g opacity="0.9">
+      <rect x="74" y="196" width="16" height="54" rx="5" fill="#0E7490" opacity="0.28"/>
+      <rect x="100" y="170" width="16" height="80" rx="5" fill="#0891B2" opacity="0.34"/>
+      <rect x="126" y="146" width="16" height="104" rx="5" fill="#0E7490" opacity="0.42"/>
+      <rect x="152" y="184" width="16" height="66" rx="5" fill="#6366F1" opacity="0.30"/>
+      <rect x="178" y="128" width="16" height="122" rx="5" fill="#0E7490" opacity="0.5">
+        <animate attributeName="height" from="122" to="132" dur="2s" repeatCount="indefinite" values="122;132;122"/>
+        <animate attributeName="y" from="128" to="118" dur="2s" repeatCount="indefinite" values="128;118;128"/>
+      </rect>
+      <line x1="70" y1="252" x2="200" y2="252" stroke="#0E7490" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- trend line, right -->
+    <g>
+      <polyline points="1064,246 1110,206 1156,222 1202,158 1246,178" fill="none" stroke="url(#accent)"
+                stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"
+                stroke-dasharray="330" stroke-dashoffset="0" opacity="0.85">
+        <animate attributeName="stroke-dashoffset" from="330" to="0" dur="2.2s" fill="freeze"/>
+      </polyline>
+      <g fill="#FFFFFF" stroke="#0E7490" stroke-width="3">
+        <circle cx="1064" cy="246" r="5"></circle>
+        <circle cx="1110" cy="206" r="5"></circle>
+        <circle cx="1156" cy="222" r="5"></circle>
+        <circle cx="1202" cy="158" r="5"></circle>
+        <circle cx="1246" cy="178" r="5" stroke="#6366F1">
+          <animate attributeName="r" values="5;7;5" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+    </g>
+
+    <!-- headline -->
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+      <text x="640" y="112" font-size="15" letter-spacing="6" fill="#0E7490" font-weight="600">
+        HELLO, WORLD — I TURN DATA INTO DECISIONS
+        <animate attributeName="opacity" from="0" to="1" dur="0.9s" begin="0.15s" fill="freeze"/>
+      </text>
+
+      <text x="640" y="176" font-size="60" font-weight="700" fill="#0F172A" letter-spacing="1">
+        Devanshi Bachhote
+        <animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.3s" fill="freeze"/>
+        <animateTransform attributeName="transform" type="translate" values="0 12;0 0" dur="0.9s" begin="0.3s" fill="freeze"/>
+      </text>
+
+      <text x="640" y="214" font-size="19" fill="#475569" letter-spacing="0.4">
+        Data Analytics · Machine Learning · Business Intelligence
+        <animate attributeName="opacity" values="0;1" dur="0.9s" begin="0.7s" fill="freeze"/>
+      </text>
+
+      <!-- accent rule -->
+      <rect x="560" y="236" width="160" height="4" rx="2" fill="url(#accent)">
+        <animate attributeName="opacity" values="0;1" dur="0.8s" begin="0.85s" fill="freeze"/>
+        <animate attributeName="width" from="40" to="160" dur="0.9s" begin="0.85s" fill="freeze"/>
+        <animate attributeName="x" from="620" to="560" dur="0.9s" begin="0.85s" fill="freeze"/>
+      </rect>
+    </g>
+
+    <!-- chips -->
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">
+      <g>
+        <rect x="392" y="262" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#BAE6FD"/>
+        <text x="467" y="284" fill="#0E7490">Python &amp; Pandas</text>
+        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.05s" fill="freeze"/>
+      </g>
+      <g>
+        <rect x="554" y="262" width="172" height="34" rx="17" fill="#FFFFFF" stroke="#C7D2FE"/>
+        <text x="640" y="284" fill="#4338CA">Scikit-learn &amp; ML</text>
+        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.2s" fill="freeze"/>
+      </g>
+      <g>
+        <rect x="738" y="262" width="150" height="34" rx="17" fill="#FFFFFF" stroke="#BAE6FD"/>
+        <text x="813" y="284" fill="#0E7490">Power BI · Excel</text>
+        <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="1.35s" fill="freeze"/>
+      </g>
+    </g>
+
+    <!-- shimmer sweep -->
+    <rect x="-260" y="0" width="260" height="340" fill="url(#sweep)" transform="skewX(-16)">
+      <animate attributeName="x" values="-260;1400" dur="6.5s" begin="1.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
