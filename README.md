@@ -1,12 +1,3 @@
-<!--
-  ═══════════════════════════════════════════════════════════════════════════
-  PROFILE README · Devanshi Bachhote
-  Theme : light • accent teal (#0E7490) → indigo (#6366F1)
-  Files needed in this repo:  assets/banner.svg , README.md
-  Optional (auto-generated):  output/github-contribution-grid-snake.svg  +  .github/workflows/snake.yml
-  ═══════════════════════════════════════════════════════════════════════════
--->
-
 <div align="center">
   <img src="assets/banner.svg" alt="Devanshi Bachhote — Data Analytics, Machine Learning, Business Intelligence" width="100%" />
 </div>
@@ -44,7 +35,7 @@ Feature engineering, model comparison, and explaining results with clean visuals
 <td width="50%" valign="top">
 
 **📍 Based in**
-Gujarat, India · open to remote & hybrid
+Gujarat, India · open to Work
 
 **📚 Currently**
 Building depth in statistics, SQL and dashboard design — one project every few days.
@@ -230,39 +221,6 @@ flowchart LR
 - ⚖️ **Honest metrics.** For rare events I report precision–recall and the *cost* of each error — never bare accuracy.
 - 🧾 **Explainability is the deliverable.** Each repo ends with a plain-English recommendation a business team can act on.
 - ♻️ **Reproducible notebooks.** Random seeds set, pipelines saved, and every step documented in the README.
-
----
-
-## 📊 GitHub at a glance
-
-<div align="center">
-  <a href="https://github.com/DevanshiBachhote2007">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevanshiBachhote2007&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=0E7490&icon_color=0891B2&text_color=334155&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  </a>
-  <a href="https://github.com/DevanshiBachhote2007">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevanshiBachhote2007&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0E7490&text_color=334155&langs_count=8" alt="Top languages" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=DevanshiBachhote2007&hide_border=true&background=FFFFFF&stroke=E2E8F0&ring=0E7490&fire=0891B2&currStreakLabel=0E7490&sideLabels=334155&dates=94A3B8&currStreakNum=0F172A&sideNums=0F172A" alt="Streak stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=DevanshiBachhote2007&theme=flat&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="GitHub trophies" />
-</div>
-
----
-
-## 🌱 Contribution graph
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DevanshiBachhote2007/DevanshiBachhote2007/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DevanshiBachhote2007/DevanshiBachhote2007/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/DevanshiBachhote2007/DevanshiBachhote2007/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</div>
 
 ---
 
